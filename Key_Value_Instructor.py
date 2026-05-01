@@ -1,0 +1,11 @@
+# Dictionary for instructors
+
+Instructor = {
+    "CSC101": "Haynes",
+    "CSC102": "Alvarado",
+    "CSC103": "Rich",
+    "NET110": "Burke",
+    "COM241": "Lee"
+}
+
+ 
